@@ -15,11 +15,10 @@ A modern, responsive portfolio website showcasing my projects, skills, and profe
 
 ```
 github-page/
-├── index.html          # Main landing page
-├── about.html          # About page with experience timeline
-├── projects.html       # Portfolio showcase
-├── styles.css          # Main stylesheet
-├── script.js           # JavaScript functionality
+├── index.html          # Main landing page with profile and links
+├── styles.css          # Main stylesheet with masculine gradient theme
+├── script.js           # JavaScript functionality and animations
+├── .gitignore          # Git ignore file
 └── README.md           # This file
 ```
 
@@ -33,31 +32,32 @@ github-page/
 
 ## 🎨 Design Features
 
-- **Gradient Backgrounds**: Modern gradient designs
-- **Card-based Layout**: Clean card components
+- **Masculine Gradient Theme**: Deep navy blue to dark gray gradient backgrounds
+- **Card-based Layout**: Clean card components with glassmorphism effects
 - **Smooth Animations**: CSS transitions and JavaScript animations
 - **Mobile-first**: Responsive design approach
-- **Dark/Light Theme**: Theme toggle functionality (ready for implementation)
+- **Professional Color Scheme**: Masculine navy blue and charcoal gray palette
 
-## 📱 Pages Overview
+## 📱 Features Overview
 
-### Home Page (`index.html`)
-- Hero section with animated code
-- Featured tools section (Rebas Calculator & Converter)
-- Skills showcase
-- Contact information with social links
+### Professional Profile
+- Clean avatar with masculine gradient styling
+- Professional title and location display
+- Modern card-based link layout
 
-### About Page (`about.html`)
-- Personal introduction
-- Experience timeline
-- Values and principles
-- Professional stats
+### Featured Tools & Links
+- **Salary Converter**: Exchange rate calculator for Philippine salaries
+- **Tax Calculator**: Philippine tax computation tool
+- **Professional Website**: Main portfolio site
+- **GitHub & LinkedIn**: Social media profiles
+- **Blog**: Technical writing and insights
+- **Meeting Scheduler**: Calendly integration
 
-### Projects Page (`projects.html`)
-- Featured projects with detailed descriptions
-- Complete project portfolio
-- Technology showcase
-- Links to live demos and source code
+### Design Elements
+- Masculine navy blue to dark gray gradient background
+- Glassmorphism card effects with backdrop blur
+- Intuitive iconography (calculator for tax, exchange for salary converter)
+- Smooth hover animations and transitions
 
 ## 🔗 Featured Links
 
@@ -101,20 +101,21 @@ git push -u origin main
 ## 🎯 Customization
 
 ### Updating Personal Information
-1. Edit `index.html` to update hero section
-2. Modify `about.html` for personal details
-3. Update `projects.html` with your projects
-4. Change social links in all files
+1. Edit `index.html` to update profile section (name, title, location)
+2. Modify social links and professional links
+3. Update avatar icon or styling
+4. Change contact information
 
 ### Styling Changes
 - Modify `styles.css` for design updates
-- Update CSS custom properties (variables) for color scheme
-- Adjust responsive breakpoints as needed
+- Update gradient colors in the `body` and `.avatar` selectors
+- Adjust card styling, colors, and effects
+- Modify responsive breakpoints as needed
 
-### Adding New Projects
-1. Add project cards to `projects.html`
-2. Include project images, descriptions, and links
-3. Update technology tags as needed
+### Adding New Links
+1. Add new link cards to the `.links` section in `index.html`
+2. Choose appropriate Font Awesome icons
+3. Update hover effects and styling as needed
 
 ## 📊 Performance Features
 
