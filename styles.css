@@ -26,6 +26,41 @@ body {
     text-align: center;
 }
 
+/* Semantic HTML support */
+main.container {
+    display: block;
+}
+
+header.profile {
+    margin-bottom: 40px;
+}
+
+nav.links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+footer.footer {
+    color: #a0aec0;
+    font-size: 14px;
+}
+
+address.location {
+    font-style: normal;
+    color: #a0aec0;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+p.job-title {
+    color: #718096;
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 4px;
+}
+
 /* Profile Section */
 .profile {
     margin-bottom: 40px;
