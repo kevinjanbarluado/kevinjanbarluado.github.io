@@ -1,6 +1,6 @@
 # Kevin Jan Barluado's GitHub Pages Portfolio
 
-A modern, responsive portfolio website showcasing my projects, skills, and professional experience as a software developer. This site features my technical expertise, project portfolio, and professional journey in software development.
+A modern, responsive portfolio website showcasing my projects, skills, and professional experience as an AI engineer and senior full-stack engineer. This site features my technical expertise, project portfolio, and professional journey in software development.
 
 ## 🚀 Features
 
